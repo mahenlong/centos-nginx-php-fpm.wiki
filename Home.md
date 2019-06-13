@@ -1,4 +1,6 @@
 Welcome to the centos-nginx-php-fpm wiki!
+
+
 1.
 docker build -t nginx-php:latest .
 
